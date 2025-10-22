@@ -1,3 +1,2 @@
-People with speech disabilities, or other issues like autism, Down syndrome, lisps, etc., often face difficulties engaging in effective conversations. Our bot, *"Boot"*, makes such individuals' journey through society easier.
-
+People with speech disabilities, or other issues like autism, Down syndrome, lisps, etc, often find it impossible to integrate themselves into society. Stranded and alone, they watch as others toss weird looks and whispers behind their backs, all while being unable to seek comfort. The fear of being made fun of, the fear of their voice being too loud, and the fear of not being perfect shackles them from being able to approach others. Our project aims to empower these people with the ability to communicate freely.  
 ヽ(^o^)ノ
